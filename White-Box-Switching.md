@@ -1,12 +1,12 @@
 # White Box Switching
 
 ## The Topic
-This Capstone will involve creating the back-end infrastructure for online leader-board functionality in a single-play video game so that players can compete with one another despite playing the game alone. This mostly entails creating a functioning online database to drive the leader-board.  
+Test the efficacy of white box switches or Bare-metal switches as alternatives to the typical vendor switches
 
 ## Overview
-This is a project that interests me because I am both looking for ways to broaden my knowledge of system administration and dev-ops on top of the fast that I am an avid competitive gamer making the work seem a little more meaningful to me. The idea of working with my game design friend on their capstone game has been an idea for a while and I believe it could be an interesting example of interdisciplinary work, bringing two seemingly separate majors together to create a more complete project.   
+This seems like and interesting project to me because it will allow me to learn from the ground up how switches work. Even if this ends up being inefficient, I believe this experience will allow me to better understand the typical vendor switches while using those.
 
 ## Topic Description
-This project will require the creation of a database hosted on some kind of web connected service or device. This database will have to be able to collect data from players and then be able to return them back to each player's game client to maintain an updated global player leader board. This not only requires the creation of such a database but also ensuring that player data is safe and secure on both ends as well as in transit. A third step of this project will be working with the game production team in order to ensure smooth integration in the game.  
+This project would require that I attempt to replicate typical switch capabilities using a white box switch, this will likely include more coding and low level configuration than a typical switch but it could also allow for much more customization and even possible improvements in security options as well.
 
 [Home](https://github.com/Benjamin-Whitcomb/Capstone/wiki)
