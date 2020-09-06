@@ -3,4 +3,4 @@
 
 [Online Leader-board for capstone video game](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Online-Leader-board-for-capstone-video-game)
 
-White-box Switching
+[White-box Switching](https://github.com/Benjamin-Whitcomb/Capstone/wiki/White-Box-Switching)
