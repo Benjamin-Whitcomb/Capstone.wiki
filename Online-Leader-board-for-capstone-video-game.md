@@ -1,12 +1,12 @@
 # Online Leader-board for capstone video game
 
 ## The Topic
-This capstone will feature the design, development and delivery of a highly secure client server application whose purpose is to provide normally sedentary knowledge workers a prod to leave their desks, discord, and slack for 30 seconds of body weight exercise on a regularly scheduled basis.
+This Capstone will involve creating the back-end infrastructure for online leader-board functionality in a single-play video game so that players can compete with one another despite playing the game alone. This mostly entails creating a functioning online database to drive the leader-board.  
 
 ## Overview
-As a member of a Security Operations Staff, I worked in a "cube-city" consisting of a number of analysts, systems administrators and security personnel. The two rows of coworkers that I had visibility of (without hopping on a chair and looking over the cube walls), had a good deal of camaraderie. About six of us used a deck of cards with a random series of exercises. Every half hour of an 8-10 hour shift, we would flip a card and everyone would dive to the ground for a set of planks, pushups or 8 count body builders. The results were an increased sense of healthy competition and teamwork. I left that project in significantly better shape and I think if widely used, this application could be of benefit to some of us who are locked down, socially isolated and sedentary due to the ongoing COVID-19 Pandemic.
+This is a project that interests me because I am both looking for ways to broaden my knowledge of system administration and dev-ops on top of the fast that I am an avid competitive gamer making the work seem a little more meaningful to me. The idea of working with my game design friend on their capstone game has been an idea for a while and I believe it could be an interesting example of interdisciplinary work, bringing two seemingly separate majors together to create a more complete project.   
 
 ## Topic Description
-Inspired by the deck concept and a healthy interest in programming languages and technologies such as C++, RESTful services, database programming and secure service development, I propose to develop a very simple server based application that can be accessed via the web, a console application, bot (discord or slack) that will remind a user to complete out a randomly selected exercise and will also record their reps, duration, lifted weight depending on the exercise and the equipment they have on hand.
+This project will require the creation of a database hosted on some kind of web connected service or device. This database will have to be able to collect data from players and then be able to return them back to each player's game client to maintain an updated global player leader board. This not only requires the creation of such a database but also ensuring that player data is safe and secure on both ends as well as in transit. A third step of this project will be working with the game production team in order to ensure smooth integration in the game.  
 
 ## [Home](https://github.com/Benjamin-Whitcomb/Capstone/wiki/home)
