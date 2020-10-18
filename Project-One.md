@@ -96,6 +96,13 @@ _brctl show_ to show bridge ports and config
 
 ![image](https://user-images.githubusercontent.com/47860616/96374855-5ca91d00-1143-11eb-82a5-60a030ba5371.png)
 
+**Cumulus does layer 3**
+
+_net add interface swp1 ip address 10.1.1.1/30_
+
+to add an ip to a bridge port, you must add it to a vlan (the vlan command is also how you add a normal port to a vlan without the ip part)
+
+![image](https://user-images.githubusercontent.com/47860616/96375063-c7a72380-1144-11eb-97e5-65120f34f586.png)
 
 [References](https://github.com/Benjamin-Whitcomb/Capstone/wiki/References)
 
