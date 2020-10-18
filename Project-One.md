@@ -26,6 +26,8 @@ The goal of this project was to get he wheels turning on White-Box Switching. As
 
    * Vlans
 
+* Attempt virtual network
+
 **Shift to more of a layer 3 project using open-source router or open firewall OS with Protectli Vault (https://protectli.com/) hardware - we have some of these and can get more as they are quite affordable.**
 
 ### Technical Documentation:
@@ -106,8 +108,25 @@ to add an ip to a bridge port, you must add it to a vlan (the vlan command is al
 
 ![image](https://user-images.githubusercontent.com/47860616/96375063-c7a72380-1144-11eb-97e5-65120f34f586.png)
 
-[References](https://github.com/Benjamin-Whitcomb/Capstone/wiki/References)
+### Tasks
 
+Research: not much to talk about in this regard. Cumulus OS jumped out as a good candidate immediately and only got more attractive as the options become clearer. Most importantly, Cumulus had a free version while many other options did not. This made the choice easy as regardless of choices, a free testing option made the most sense in this use case. 
+
+Install on VM: This was very easy and honestly wasnt even a step, just creating anew machine and doing initial config.
+
+Basic config: Very easy as well, essentially cisco with a linux flair.
+
+Attempt Virtual network:
+
+This one was the fun one. So initially I thought I could simply create virtual networks with only the switch and hosts on them basically simulating a physical cable. However this ended up not working at all due to the way VMWare handles these virtual networks. As much as I tried VMWare always ended up having its own virtual switch and because of this, testing wouldn't really mean anything as I could never be sure if the switch functionality was coming from VMWare of CumulusOS.   
+
+
+
+### Outcomes
+
+Not much was achieved unfortunately on the technical side of things, however a lot can be learned from this experience moving forward. The first three or so objectives went without much issue but trying to make a virtual network proved impractical and irrelevant to my experiments. The experience with the OS I did have however was fairly enlightening. The functionality is all there, and if connected to a network I expect it would function very well compared to other options. This being the case, if a network admin required the flexibility of bare-metal and a Linux OS, then this would be a great option. The price side of things don't seem as promising as I had originally hoped but the freedom that comes with this method is still a great benefit to those who need it. 
+
+[References](https://github.com/Benjamin-Whitcomb/Capstone/wiki/References)
 
 
 
