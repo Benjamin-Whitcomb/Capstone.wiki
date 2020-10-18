@@ -26,6 +26,8 @@ The goal of this project was to get he wheels turning on White-Box Switching. As
 
    * Vlans
 
+**Shift to more of a layer 3 project using open-source router or open firewall OS with Protectli Vault (https://protectli.com/) hardware - we have some of these and can get more as they are quite affordable.**
+
 ### Technical Documentation:
 
 Unfortunately, as suggested in my initial statement, the technical side of things was unable to be entirely fulfilled in this design project.
