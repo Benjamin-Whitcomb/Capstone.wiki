@@ -18,10 +18,10 @@
 
 # Project Two: Whitebox Routing
 
-Overview
+[Overview](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Design-project-2-overview)
 
-Design Project 2
+[Design Project Two](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Design-Project-Two:-Layer-Three-Proof-of-Concept)
 
-References
+[References](https://github.com/Benjamin-Whitcomb/Capstone/wiki/References)
 
 
