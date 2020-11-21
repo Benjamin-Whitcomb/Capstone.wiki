@@ -62,7 +62,27 @@ For this project all I did was add an upstream gateway, dns, subnet, and address
 
 All thats left is to plug a host into the LAN port and call it a day.
 
+### Tasks
 
+* Research Possible OS and Hardware Combinations:
+
+These kind of just fell into my lap, the hardware was what was available, and pfsense was the easiest choice given the situation. All went well and was a fairly cut and dry ressearch process.
+
+* Install routing OS in virtual environment
+
+Easy as can be, pfsense is a awesome software because of how easy it is to get going and off the ground. This was basically here just to make sure any OS I did choose would work at all, and that I wouldnt be super confused while I installed it on the hardware.
+
+* Install OS on hardware
+
+Also fairly straight forward though it is always fun to get wires plugged in and actually do some real networking work.
+
+* Create small test environment
+
+This was great to actually do. Most of what we do in classes here is virtual, which is great for learning especially when things get a bit more complex. That said its always nice to actually see what your doing and this was an opportunity for just that. There werent really any major hurdles other than trying to find a vga cable and a thumb drive.
+
+### Outcomes
+
+Project went smoothly and im happy with what I was able to achieve as it has set a nice precedent going forward as well as simply being a proof of concept. This served to prove what i wasnt to do is possible and not overly complex. This means I will be able to come up with some really fun projects for next semester without being bogged down to heavily in the super in depth OS level stuff that I thought might be the case with this kind of hardware.  
 
 
 
