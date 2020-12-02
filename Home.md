@@ -11,7 +11,7 @@
 
 [Abstract](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Abstract)
 
-Problem and Purpose.
+[Problem and Purpose](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Problem-and-Purpose)
 
 # Project One: Whitebox Swithing
 
