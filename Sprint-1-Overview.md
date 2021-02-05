@@ -10,5 +10,7 @@ Objectives
 
 * If time permits, move forward with the above.
 
+[Project board](https://github.com/Benjamin-Whitcomb/Capstone/projects/7)
+
 
 
