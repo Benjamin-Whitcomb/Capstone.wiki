@@ -35,6 +35,8 @@
 
 Dependencies 
 
-# Sprint 1: Overview
+# Sprint 1
+
+Overview
 
 
