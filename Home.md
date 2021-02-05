@@ -37,6 +37,6 @@ Dependencies
 
 # Sprint 1
 
-Overview
+[Overview](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Sprint-1-Overview)
 
 
