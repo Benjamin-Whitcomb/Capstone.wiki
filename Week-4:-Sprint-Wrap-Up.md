@@ -16,3 +16,11 @@ This is the bulk of this sprint and I will be discussing what each possible proj
 
 **Dynamic Rule Updates:**
 
+Overview:
+
+Dynamic Rule updates are a method for blocking known bad IPs automatically based on a universal list of known bad actor IP addresses. This allows systems administrators to block known bad IPs without having to manually update a router's blacklists every time a new bad actor is identified.
+
+Implementation:
+
+There are a few methods for doing this and many are very straight forward. Pfsense has an addon called pfblockerng that does this automatically. This add on allows you to subscribe to up-to-date IP lists which are pulled from the internet to the firewall in order to keep an updated list. 
+
