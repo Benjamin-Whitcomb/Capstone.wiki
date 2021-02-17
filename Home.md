@@ -42,3 +42,5 @@ Dependencies
 [Week 2 Reflection](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Week-2-Reflection)
 
 [Week 3 Update](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Week-3-Update)
+
+[Week 4: Wrap up](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Week-4:-Sprint-Wrap-Up)
