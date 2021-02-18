@@ -20,6 +20,13 @@ After this we need to enable the actual meat of this add on and that is DNSBL. T
 
 Finally, we can chose which databases we want to subscribe to under the feeds tab.
 
+![image](https://user-images.githubusercontent.com/47860616/108286637-70977680-7157-11eb-83b4-8d3d92ef6840.png)
+
+Each of these predefined feeds is specialized for certain types of IP blocking. Some are for malware and other malicious sites, some allow for add blocking and others will block adult content. I decided to use the feodo blocker as it is a pretty basic list of botnet and malware addresses and covers a decent base of known malicious actors. You can click on each of the feeds to browse to each respective webpage which will give more details regarding what is being blocked and how often the lists are updated.
+
+That's all for the basics. I would like to dig deeper into this in the coming sprints though I'm not sure how much can be done with this specific tool. So I don't think this will end up being the main focus of the project despite it being very useful.  
+
+
 
  
 
