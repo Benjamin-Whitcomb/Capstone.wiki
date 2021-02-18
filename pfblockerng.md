@@ -16,6 +16,10 @@ Once at the config menu, we need to enable the service if it isn't already. The 
 
 After this we need to enable the actual meat of this add on and that is DNSBL. This is the tool that blocks the specified addresses based on the pools we subscribe to. To do this simply go to the DNSBL tab and check 'enable DNSBL'
 
+![image](https://user-images.githubusercontent.com/47860616/108286524-3b8b2400-7157-11eb-80e6-b60395a1df2b.png)
+
+Finally, we can chose which databases we want to subscribe to under the feeds tab.
+
 
  
 
