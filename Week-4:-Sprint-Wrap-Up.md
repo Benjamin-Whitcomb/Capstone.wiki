@@ -26,3 +26,21 @@ There are a few methods for doing this and many are very straight forward. Pfsen
 
 [pfblockerng install and configuration ](https://github.com/Benjamin-Whitcomb/Capstone/wiki/pfblockerng)
 
+
+**Session Bypass**
+
+Overview:
+
+Often times a firewall can be a bottleneck for connections that require a high bandwidth as the firewall has to check the information being sent before it is allowed through to the network. One way we can avoid this issue is by allowing trusted connections to bypass the firewall systems to increase transfer speeds and reduce strain on the firewall itself.
+
+Implementation: There dont seem to be many straight forward implementations of this functionality, the nest few sprints will be dedicated to finding and implementing a rudimentary version of this. 
+
+**Graylisting** 
+
+Overview:
+
+Graylisting is a way of 'soft-blacklisting' typically used in mail servers that will deny an initial email if the email comes from a non-reputable source (basically anything that isn't a well known mail provider ie. google, yahoo) and then allow the second message. The idea behind this is that most spam mailers wont persist past the first message as it is a waste of their time. This in theory should reduce the number of spam messages being received by the end user.
+
+Implementation:
+
+This doesn't seem to be something that I would find all that interesting or widely useful in my own day to day so I would like to put it on the backburner for the time being and possibly look into it if there is some free time in the next few weeks.
