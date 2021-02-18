@@ -10,3 +10,12 @@ You should now see a new tab under firewall called pfblockerng, this is where we
 
 ![image](https://user-images.githubusercontent.com/47860616/108284163-b3a31b00-7152-11eb-8012-72ccb3aad7d0.png)
 
+Once at the config menu, we need to enable the service if it isn't already. The first two checkboxes should be checked.
+
+![image](https://user-images.githubusercontent.com/47860616/108285448-1ac1cf00-7155-11eb-82dd-ad6fe2904830.png)
+
+After this we need to enable the actual meat of this add on and that is DNSBL. This is the tool that blocks the specified addresses based on the pools we subscribe to. To do this simply go to the DNSBL tab and check 'enable DNSBL'
+
+
+ 
+
