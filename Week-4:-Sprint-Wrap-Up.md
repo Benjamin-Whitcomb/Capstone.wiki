@@ -1,3 +1,7 @@
+Deliverable Statement:
+
+This sprint was focused mainly on researching and defining a way forward for the rest of the semester. I also planned to create a working tests environment which was initially going to be physical but is now virtual. 
+
 ##  Initial Goals:
 
 * Create physical test environment.
