@@ -1,0 +1,3 @@
+This week was slower than last but I am still on a good timeline to complete my goals for the sprint.
+
+This week I worked more on the implementation of my first iteration of the session bypass and made decent progress though have yet to get it working yet. This week taught me a lot in the ways of pfsense and its many plugins as well as a bit of how VyoS works behind the scenes. No serious issues this week. Learned a lot for the next coming weeks and expect to build on my current implementation to deliver a finished working product soon. 
