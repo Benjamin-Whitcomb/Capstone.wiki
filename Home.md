@@ -53,5 +53,5 @@ Dependencies
 
 [Week 5 Reflection](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Week-5-Reflection)
 
-
+[Week 6 Reflection](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Week-6-Reflection)
 
