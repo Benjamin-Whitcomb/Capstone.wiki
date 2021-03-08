@@ -1,4 +1,4 @@
-
+[Week 6 Reflection](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Week-6-Reflection)
 # Capstone Ideas
 
 [Online Leader-board for capstone video game](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Online-Leader-board-for-capstone-video-game)
