@@ -55,3 +55,6 @@ Dependencies
 
 [Week 6 Reflection](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Week-6-Reflection)
 
+Week 7 Reflection
+
+Sprint 2 Wrap up
