@@ -28,13 +28,35 @@ Now you should head over to the updates tab and force an update.
 
 ![image](https://user-images.githubusercontent.com/47860616/111087839-3ae97180-84fa-11eb-89cf-03a7ff0ea41e.png)
 
+Once completed each of the rulesets we enabled before should show an Md5 hash as well as the date and time the rules were updated.
 
 # Interfaces
 
 In order for snort to work, we need to set which interface it is listening on. In our test network, we have only one outward facing interface and that is the WAN interface, so we will set that to be our snort interface.
 
 To do this we need to navigate to the interfaces tab of the snort menu. Here you will see a green add button. Click this and we can begin configuration of the new interface.
+
+Simply choose the desired interface here and click save at the bottom.
+
+Now you should notice that all the tabs have changed to the name of your chosen interface. Navigate to the * Categories tab and enable the rules you would like to load at startup. I decided to enable all rules to best showcase the efficacy of the service.
  
+![image](https://user-images.githubusercontent.com/47860616/111087988-45f0d180-84fb-11eb-8528-01f4b96ffd54.png)
+
+Finally we need to activate the interface which can be done by simply clicking again on the snort interfaces tab. Here simply click the blue 'play' button and a gear will begin turning to signify the interface starting up. A green check signifies a started interface.
+
+![image](https://user-images.githubusercontent.com/47860616/111088164-3f168e80-84fc-11eb-8ab7-ec81fac973e4.png)
+
+# Pass Lists and interface variables (Basic Session Bypass)
+
+Using the WAN variables tab we can set the typical servers you would expect to be making traffic on your network. Things like DNS and FTP server can be set here in order to reduce load on the server and increase speeds. I didnt set any as I dont have a very complex network and pfsense is already acting as a DNS forwarder.
+
+Pass lists allow for a more detailed customization of what to let through. These are lists of IPs that will NEVER be blocked, so be sure they are safe. This is also a way to increase speeds through the IDS. Things like youtube and netflix are decent choices here as streaming video is often negatively impacted when put through an IDS due to the nature of video streaming.
+
+First we need to make a list. I chose to add our WAN gateways and local networks as well as the WAN DNS servers. This should help speed up typical browsing activity without reducing security much.
+
+![image](https://user-images.githubusercontent.com/47860616/111088703-d250c380-84fe-11eb-8c0a-49bc8618505d.png)
+
+
 
  
 
