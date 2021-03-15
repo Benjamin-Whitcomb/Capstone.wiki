@@ -60,9 +60,11 @@ Using the WAN variables tab we can set the typical servers you would expect to b
 
 Pass lists allow for a more detailed customization of what to let through. These are lists of IPs that will NEVER be blocked, so be sure they are safe. This is also a way to increase speeds through the IDS. Things like youtube and netflix are decent choices here as streaming video is often negatively impacted when put through an IDS due to the nature of video streaming.
 
-First we need to make a list. I chose to add our WAN gateways and local networks as well as the WAN DNS servers. This should help speed up typical browsing activity without reducing security much.
+First we need to make a list. I chose to add our WAN gateways and local networks as well as the WAN DNS servers. This should help speed up typical browsing activity without reducing security much. Choose the alias we made earlier and all should be ready to go.
 
 ![image](https://user-images.githubusercontent.com/47860616/111088703-d250c380-84fe-11eb-8c0a-49bc8618505d.png)
+
+
 
 
 
