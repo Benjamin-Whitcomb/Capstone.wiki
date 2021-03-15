@@ -48,6 +48,14 @@ Finally we need to activate the interface which can be done by simply clicking a
 
 # Pass Lists and interface variables (Basic Session Bypass)
 
+Before anything we need to create an alias for our allowed hosts. To do this go to firewall --> Aliases and click add.
+
+Here simply make and add your trusted host IP addresses. This isnt the best way to add something like YouTube or Netflix, but instead for remote servers or hosts you trust.
+
+![image](https://user-images.githubusercontent.com/47860616/111089109-c36b1080-8500-11eb-8969-d56e8208333b.png)
+
+I just used another windows machine on another virtual network for this.
+
 Using the WAN variables tab we can set the typical servers you would expect to be making traffic on your network. Things like DNS and FTP server can be set here in order to reduce load on the server and increase speeds. I didnt set any as I dont have a very complex network and pfsense is already acting as a DNS forwarder.
 
 Pass lists allow for a more detailed customization of what to let through. These are lists of IPs that will NEVER be blocked, so be sure they are safe. This is also a way to increase speeds through the IDS. Things like youtube and netflix are decent choices here as streaming video is often negatively impacted when put through an IDS due to the nature of video streaming.
