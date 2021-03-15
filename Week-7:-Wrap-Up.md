@@ -20,8 +20,11 @@ This choice ended up being between two big OSs and those were pfsense or VyoS, F
 
 As stated earlier, I was able to implement snort as an IDS. This was step one in creating a basic session bypass as snort also has basic tools for doing so.
 
+[Snort IDS Install](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Snort-IDS-install)
 
+## Customize to allow or dynamic updates or streamlined updates to trusted IPs/ connections.
 
+going forward I would like to explore a few more features of snort as well as trying to possibly write some kind of script or external tool to update these pass lists when needed. For now, I didn't have time to go any further as many of the ideas I had prior to working with snort failed and made no substantial progress. 
 
 
 
