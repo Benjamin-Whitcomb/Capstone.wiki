@@ -62,3 +62,5 @@ Dependencies
 # Sprint 3
 
 [Overview](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Sprint-3-Overview)
+
+[Week 8 Reflection](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Week-8-Reflection)
