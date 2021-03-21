@@ -1,0 +1,1 @@
+This week was a slower week for this project, took a bit of a break for the "break week" but still did a little work on the project. Mostly looked into the rest of snort's features. This week I was able to gain some better knowledge of snort and its workings and going forward this will be helpful as I work more closely with the IDS and session bypass.
