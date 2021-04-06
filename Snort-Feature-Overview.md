@@ -13,3 +13,10 @@ Each log shows the date and time it was generated, the protocol, source and dest
 The SID column also has a few icons, the plus will add the SID to a suppress list and the x icon will disable the enforcing ruleset associated with the alert.
 
 ### Suppress Lists.
+
+Suppression lists are mainly used to avoid false positives by suppressing alerts from known safe addresses. This is something that will likely be modified with future version of the bypass scripts.
+
+![image](https://user-images.githubusercontent.com/47860616/113755439-4df8f700-96de-11eb-93d8-09bd44dcccba.png)
+
+Suppression offers a method for reducing false positives while still inspecting network traffic as it passes. Unlike disabling a rule entirely, suppression lists still inspect the network traffic, but simply don't send an alert. This can be advantageous for certain applications but can also be unneeded as it puts stress on the server. This is something that might prove useful in automation as the continued monitoring of the connection will be needed if I want to block the connection again when its no longer needed.   
+ 
