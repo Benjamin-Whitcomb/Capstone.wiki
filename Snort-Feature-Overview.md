@@ -30,6 +30,9 @@ Setting up the interface is the same as it was with the WAN interface, however w
 
 ![image](https://user-images.githubusercontent.com/47860616/113759012-961a1880-96e2-11eb-9a56-eec18037eeaa.png)
 
+After this feature is properly installed, alerts should now show the application they are using if they end up being detected by snort.
+
+![image](https://user-images.githubusercontent.com/47860616/113759196-cf528880-96e2-11eb-8e33-26b2cc22100e.png)
 
     
  
