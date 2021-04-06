@@ -1,1 +1,3 @@
-Wrap Up
+Deliverable Statement:
+
+This sprint was focused on the further investigation of snort, as well as the creation and basic implementation of an automated (or semi-automated) tool for updating snort session bypass rules to allow for high bandwidth traffic to bypass the snort IDS. Though initially I had hoped to have a more robust solution by this sprint's end, this proved to much more difficult than I had hoped. That said, there was decent progress against our original goals and I have gained a significantly more in depth understanding of snort and pfsense. This information will be important moving forward as next sprint will be focused on making everything run smoothly as well as improving upon the system already in place.   
