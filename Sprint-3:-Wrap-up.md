@@ -18,4 +18,4 @@ This sprint was focused on the further investigation of snort, as well as the cr
 
 This section will not be exhaustive as snort has quite a few features. For this reason, I have chosen a few features that think may be useful for my project and have outlined them below. This will not be an installation or configuration guide either but may include some of the more unique issues I faced with each feature.
 
- 
+[Snort Features](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Snort-Feature-Overview)
