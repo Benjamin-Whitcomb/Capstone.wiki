@@ -26,3 +26,5 @@
 | | Vyos Website, used in research process.
 | [13](references#13) | https://docs.netgate.com/pfsense/en/latest/packages/snort/setup.html
 | | Snort documentation
+| [14](references)#14
+| | http://books.gigatux.nl/mirror/snortids/0596006616/snortids-CHP-3-SECT-3.html
