@@ -2,7 +2,7 @@
 
 ### Alerts
 
-Alerts are of course a huge part of snort and could possibly be used to interact with future scripts in order to automate the session bypass functionality I plan hope to create. 
+Alerts are of course a huge part of snort and could possibly be used to interact with future scripts in order to automate the session bypass functionality I hope to create. 
 
 Alerts appear in the snort section of your pfsense dashboard. 
 
