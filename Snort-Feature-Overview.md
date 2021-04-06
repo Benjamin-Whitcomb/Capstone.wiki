@@ -11,3 +11,5 @@ Alerts appear in the snort section of your pfsense dashboard.
 Each log shows the date and time it was generated, the protocol, source and destination IP addresses and a description of the threat. The magnifying glass icon will perform a reverse dns lookup of the address, while the plus icon automatically adds that alert to a suppress list. If the alert results in a block, there will be a trash icon, which will remove those addresses from that list.
 
 The SID column also has a few icons, the plus will add the SID to a suppress list and the x icon will disable the enforcing ruleset associated with the alert.
+
+### Suppress Lists.
