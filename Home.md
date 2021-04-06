@@ -68,3 +68,5 @@ Dependencies
 [Week 9 Reflection ](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Week-9-Reflection)
 
 [Week 10 Reflection](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Week-10-reflection)
+
+[Sprint 3: Wrap up](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Sprint-3:-Wrap-up)
