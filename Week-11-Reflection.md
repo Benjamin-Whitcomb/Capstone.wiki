@@ -1,0 +1,1 @@
+This week was a catch up for last week as well as continuing to dig into the backend of snort's logging system. Moving forward will be much of the same and at this point it is simply getting as much done as possible before the final weeks and presentation comes through.
