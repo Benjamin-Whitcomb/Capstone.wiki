@@ -16,4 +16,4 @@ As stated above in the deliverable statement not all goals were met. The first g
 
 [Snort file system and command line modification.](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Snort-File-system-and-Command-Line-Modification)
 
-The remaining goals were found to be overly complex and ultimately each version of this project was more complicated from a user and developer standpoint than the already existing tools provided by snort and pfsense. More detail will provided in the above technical documentation.
+The remaining goals were found to be overly complex and ultimately each version of this project was more complicated from a user and developer standpoint than the already existing tools provided by snort and pfsense. More detail will provided in the below postmortem section.
