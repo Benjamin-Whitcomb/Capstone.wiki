@@ -26,4 +26,35 @@ _rules_
 
 _threshold.conf_
 
+### preproc_rules
+
+![image](https://user-images.githubusercontent.com/47860616/116009999-6f1c7b80-a5ea-11eb-8516-84f3ae698f75.png)
+
+This file contains the base rules for snort's preprocessor. This means these rules are applied quickly before the real IDS systems look over the incoming packets. As you can see, the syntax is still in the style of the other metadata folders. This means it is very tedious for a user to input any kid of rules without some kind of assistance from an external tool. This is the main system I used to create a script. The script simply appends a new rule to the end of the list, which can be removed after the desired connection closes with the same script. This requires the user to cross reference other snort documentation however due to the unintuitive syntax.
+
+This is the same for decoder rules, sensitive data rules are empty as of now as I haven't configured any rules for this feature of snort.
+
+### rules
+
+This folder contains the more general rules for the interface. However the two files within are blank due to me not configuring these rules per interface but instead allowing for the main snort rules to be inherited by each interface.
+
+### threshold.conf
+
+This config file allows for the suppression of alerts based on a certain threshold. This is something that could be used to further improve the script by allowing alerts to be suppressed on command without totally allowing the connection through. This is something you would want to do if you decided to permanently include a trusted connection without totally ignoring the traffic from it.
+
+### main rules
+
+This folder contains each ruleset that we have downloaded for snort and is used to apply to both interfaces at this point.
+
+![image](https://user-images.githubusercontent.com/47860616/116010422-d63b2f80-a5ec-11eb-84be-c75c45607184.png)
+
+Each of these .rules files contains similar rules to the other config files discussed above. This of course allows for the same kind of simple modifications with my script by simply changing the file being modified. I could easily request user input for the file to make this more possible.
+
+
+
+
+
+
+
+ 
 
