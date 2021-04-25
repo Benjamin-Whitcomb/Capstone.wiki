@@ -14,6 +14,8 @@ This was something that held up future plans and was something that made me stop
 
 ## Conclusion
 
-In conclusion, one of the three goals was achieved for this sprint. I feel as though this is, while disappointing, a valuable lesson in scope and prior research as well as time management. Initially this project seemed well within a reasonable scope range for this semester but due to my lack of prior research, turned out to be much larger an undertaking that initially expected. This was something I realized too late to compensate for leading to the current situation. Looking back, had I done some more research, or started on the project a bit sooner, I may have been able to reevaluate the requirements and change direction before it was too late. However, considering the issues I ran into I think this has been a very enlightening experience.  
+In conclusion, one of the three goals was achieved for this sprint. I feel as though this is, while disappointing, a valuable lesson in scope and prior research as well as time management. Initially this project seemed well within a reasonable scope range for this semester but due to my lack of prior research, turned out to be much larger an undertaking that initially expected. This was something I realized too late to compensate for leading to the current situation. Looking back, had I done some more research, or started on the project a bit sooner, I may have been able to reevaluate the requirements and change direction before it was too late. However, considering the issues I ran into I think this has been a very enlightening experience.
+
+At the end of the day there is little reason for this kind of automation when using the GUI is already so easy and streamlined. Any attempts to go further in this project are therefore unnecessary and would still face problems.
 
   
