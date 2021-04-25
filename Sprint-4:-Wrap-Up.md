@@ -1,5 +1,13 @@
-## Deliverable Statement:
+# Deliverable Statement:
 
 The purpose of this sprint was to engineer a way to change and update the underlying snort rules and pass lists in order to achieve some level of automated session bypass for connection that needed to skip the IDS for improved speeds during the connection. This was achieved in some respect but fell short of the ultimate goal that was originally hoped for. Due to the way in which the data is stored and modified for these snort rules, continuing further would only prove to be vastly more complicated and time consuming that simply using the already present GUI to make these rule updates manually. That said I was able to create a short script that can modify specific aspect of the snort ruleset through crude user input. The remainder of this page will work to explain what I have been able to achieve and explaining why I came to the decision regarding not going any further with this project.
 
-## Initial Goals:  
+# Initial Goals: 
+
+* Bash Script that accepts user input and modifies snort rules
+
+* Implement method for accepting input back from snort ('see' snort activity)
+
+* Use snort input to reactively change rules automatically ( react to snort activity )
+
+# Progress
