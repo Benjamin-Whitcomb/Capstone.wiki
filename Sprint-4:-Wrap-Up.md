@@ -10,4 +10,8 @@ The purpose of this sprint was to engineer a way to change and update the underl
 
 * Use snort input to reactively change rules automatically ( react to snort activity )
 
-# Progress
+# Progress:
+
+As stated above in the deliverable statement not all goals were met. The first goal was completed however and I have a short script that is capable of adding entries to the pass list. As of now users would need to identify a new connection via snort or otherwise and manually input the desired pass-list rule into the script to have updated. This is of course much more complicated than simply using the pfsense GUI to do the same.
+
+Snort file systems and command line modification.  
