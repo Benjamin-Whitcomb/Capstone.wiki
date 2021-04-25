@@ -18,9 +18,12 @@ _classification.config_ is a list of rule classifications
  
 ![image](https://user-images.githubusercontent.com/47860616/116009449-c9680d00-a5e7-11eb-87cb-11096bda17d8.png)
 
-gen-msg, default, file magic, sid-msg, reference, and unicode.map all contain similarly written meta data that has little use to us. The important files and directories are 
-_preproc_rules_, 
-_rules_, 
+gen-msg, default, file magic, sid-msg, reference, and unicode.map all contain similarly written meta data that has little use to us. The important files and directories are:
+
+_preproc_rules_
+
+_rules_ 
+
 _threshold.conf_
 
 
