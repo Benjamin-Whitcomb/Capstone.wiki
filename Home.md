@@ -74,3 +74,5 @@ Dependencies
 # Sprint 4
 
 [Week 11 Reflection](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Week-11-Reflection)
+
+[Sprint 4: Wrap Up](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Sprint-4:-Wrap-Up)
