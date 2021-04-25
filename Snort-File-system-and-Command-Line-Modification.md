@@ -10,4 +10,17 @@ There are a few important files and directories here for the purposes of my proj
 
 ![image](https://user-images.githubusercontent.com/47860616/116009151-eac7f980-a5e5-11eb-83cc-7bc37a2d07e4.png)
 
-Much of these files and directories are meta data that we cant use in our goals. attribute_table.dtd maps the attribute values so that snort can use them properly, _classification.config_ is a list of rule classifications, 
+Much of these files and directories are meta data that we cant use in our goals. _attribute_table.dtd_ maps the attribute values so that snort can use them properly
+
+![image](https://user-images.githubusercontent.com/47860616/116009421-8a39bc00-a5e7-11eb-9a87-c4f5fd69bcb8.png)
+
+_classification.config_ is a list of rule classifications
+ 
+![image](https://user-images.githubusercontent.com/47860616/116009449-c9680d00-a5e7-11eb-87cb-11096bda17d8.png)
+
+gen-msg, default, file magic, sid-msg, reference, and unicode.map all contain similarly written meta data that has little use to us. The important files and directories are 
+_preproc_rules_, 
+_rules_, 
+_threshold.conf_
+
+
