@@ -1,12 +1,14 @@
 [References](https://github.com/Benjamin-Whitcomb/Capstone/wiki/References)
 
-# Capstone Ideas
+# Semester One
+
+## Capstone Ideas
 
 [Online Leader-board for capstone video game](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Online-Leader-board-for-capstone-video-game)
 
 [White-box Switching](https://github.com/Benjamin-Whitcomb/Capstone/wiki/White-Box-Switching)
 
-# Collective:
+## Collective:
 
 [Abstract](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Abstract)
 
@@ -14,7 +16,7 @@
 
 [Background and History](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Background-and-History)
 
-# Project One: Whitebox Swithing
+## Project One: Whitebox Swithing
 
 [OverView](https://github.com/Benjamin-Whitcomb/Capstone/wiki/White-Box-Switching)
 
@@ -22,7 +24,7 @@
 
 [References](https://github.com/Benjamin-Whitcomb/Capstone/wiki/References)
 
-# Project Two: Whitebox Routing
+## Project Two: Whitebox Routing
 
 [Overview](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Design-project-2-overview)
 
@@ -30,11 +32,13 @@
 
 [References](https://github.com/Benjamin-Whitcomb/Capstone/wiki/References)
 
-# Next Semester: Implementation 
+## Next Semester: Implementation 
 
 Dependencies 
 
-# Sprint 1
+# Semester 2
+
+## Sprint 1
 
 [Overview](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Sprint-1-Overview)
 
@@ -46,7 +50,7 @@ Dependencies
 
 [Sprint 1: Wrap up](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Week-4:-Sprint-Wrap-Up)
 
-# Sprint 2
+## Sprint 2
 
 [Overview](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Sprint-2-Overview.)
 
@@ -58,7 +62,7 @@ Dependencies
 
 [Sprint 2: Wrap up](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Week-7:-Wrap-Up)
 
-# Sprint 3
+## Sprint 3
 
 [Overview](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Sprint-3-Overview)
 
@@ -70,7 +74,7 @@ Dependencies
 
 [Sprint 3: Wrap up](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Sprint-3:-Wrap-up)
 
-# Sprint 4
+## Sprint 4
 
 [Week 11 Reflection](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Week-11-Reflection)
 
