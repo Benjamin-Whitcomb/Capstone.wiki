@@ -16,7 +16,7 @@
 
 [Background and History](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Background-and-History)
 
-## Project One: Whitebox Swithing
+## Project One: Whitebox Switching
 
 [OverView](https://github.com/Benjamin-Whitcomb/Capstone/wiki/White-Box-Switching)
 
