@@ -1,6 +1,7 @@
 [References](https://github.com/Benjamin-Whitcomb/Capstone/wiki/References)
 
-# Semester One
+# Semester One: Planning
+
 
 ## Capstone Ideas
 
@@ -36,7 +37,7 @@
 
 [Dependencies](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Semester-2-Dependencies) 
 
-# Semester 2
+# Semester 2: Implementation
 
 ## Sprint 1
 
