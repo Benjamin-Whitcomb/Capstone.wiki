@@ -34,7 +34,7 @@
 
 ## Next Semester: Implementation 
 
-Dependencies 
+[Dependencies](https://github.com/Benjamin-Whitcomb/Capstone/wiki/Semester-2-Dependencies) 
 
 # Semester 2
 
